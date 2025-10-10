@@ -1,2 +1,3 @@
 # E-Arena
-Transformer une page web statique en un ensemble de pages interconnectées, optimisant ainsi la navigation et l'organisation du contenu.
+Notre site web EARENA vous permet de suivre et participer aux derniers tournois de esports
+cree par mohamed amine teljaoui
