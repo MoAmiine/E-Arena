@@ -398,7 +398,7 @@
             gap: 1rem;
         }
         /*contact*/
-        input[type=text],select ,textarea ,input[type=email]{
+        input[type=text],select ,textarea ,input[type=email] ,input[type=password]{
             width: 100%; 
                 padding: 12px; 
                 border: 1px solid #000000; 
@@ -500,8 +500,43 @@ input[type=email]{
             border-top: 1px solid rgba(255, 255, 255, 0.1);
             color: var(--text-secondary);
         }
-
-        /* Responsive */
+        .signup{
+        border-radius: 5px;
+        background-color: #11b547;
+        border: none;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 12px 20px;
+        transition: all 0.5s;
+        cursor: pointer;
+        border-color: #00ff88;
+        }
+        .signup span {
+        cursor: pointer;
+        display: inline-block;
+        position: relative;
+        transition: 0.5s;
+        }
+        .signup span :after {
+        content: '\00bb';
+        position: absolute;
+        opacity: 0;
+        top: 0;
+        right: -20px;
+        transition: 0.5s;
+        }
+        .signup:hover {
+        
+        padding-right: 25px;
+        background-color: #ff0080;
+        border-color: #00ff88;
+        color: #000000;
+        }
+        .signup:hover span:after {
+        opacity: 1;
+        right: 0;
+    }   
+            /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
                 font-size: 2.5rem;
